@@ -7,8 +7,6 @@
 [![Generic badge](https://shields.io/badge/version-2.0-blue.svg)](https://shields.io/)
 [![Open Source? Yes!](https://badgen.net/badge/Open%20Source%20%3F/Yes%21/blue?icon=github)](./)
 [![MIT license](https://shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-[![PHP Version](https://shields.io/badge/License-MIT-blue.svg)](./LICENSE)
-![Purpose](https://shields.io)
 <br><br>
 
 # NGINX + PHP 5.6/7+
