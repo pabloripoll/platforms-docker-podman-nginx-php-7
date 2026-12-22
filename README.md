@@ -11,7 +11,7 @@
 ![Purpose](https://shields.io)
 <br><br>
 
-# NGINX + PHP 5.6/7+ & MARIADB 10+
+# NGINX + PHP 5.6/7+
 
 > [!CAUTION]
 > **SECURITY NOTICE:** PHP versions on this repository are unsupported and exposed to unpatched security vulnerabilities.
