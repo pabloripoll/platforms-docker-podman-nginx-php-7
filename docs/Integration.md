@@ -1,5 +1,5 @@
 <div id="top-header" style="with:100%;height:auto;text-align:right;">
-    <img src="./../images/pr-banner-long.png">
+    <img src="./images/pr-banner-long.png">
 </div>
 
 # INFRASTRUCTURE PLATFORMS
@@ -9,7 +9,7 @@
 [![MIT license](https://shields.io/badge/License-MIT-blue.svg)](./LICENSE)
 <br><br>
 
-- [./main](./../../README.md)
+- [./main](./../README.md)
 
 > [!IMPORTANT]
 > - **Modular architecture:** This repository acts as part of a central hub designed to gather and orchestrate multiple standalone platform repositories. Visit [Platforms Docker / Podman Boilerplate](https://github.com/pabloripoll/platforms-docker-podman-boilerplate).
@@ -406,5 +406,5 @@ This project is open-sourced under the [MIT license](LICENSE).
 - [GO TOP ⮙](#top-header)
 
 <div style="with:100%;height:auto;text-align:right;">
-    <img src="./../images/pr-banner-long.png">
+    <img src="./images/pr-banner-long.png">
 </div>

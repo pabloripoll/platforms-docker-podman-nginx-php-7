@@ -42,7 +42,7 @@
 ![Composer](https://shields.io/badge/Composer-777BB4?style=for-the-badge&logo=composer&logoColor=white)
 
 **Platform Integration**:
-- [Platform Documentation](./docs/integration.md)
+- [Platform Documentation](./docs/Integration.md)
 
 Content:
 - Linux Alpine
@@ -245,7 +245,7 @@ $ make php-fpm-update                 updates PHP-FPM configuration without the 
 
 ## <a id="platform-integration"></a>Use this platform for your own projects
 
-The following directories structure is the suggested design to integrate this platform into your project's stack. Remember to follow the [the integration documentation](./docs/integration.md) to adapt this infrastructure platforms design to your projects.
+The following directories structure is the suggested design to integrate this platform into your project's stack. Remember to follow the [the integration documentation](./docs/Integration.md) to adapt this infrastructure platforms design to your projects.
 ```sh
 .
 ├── platforms/                              # infrastructure platforms
