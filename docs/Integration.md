@@ -14,7 +14,7 @@
 > [!IMPORTANT]
 > - **Modular architecture:** This repository acts as part of a central hub designed to gather and orchestrate multiple standalone platform repositories. Visit [Platforms Docker / Podman Boilerplate](https://github.com/pabloripoll/platforms-docker-podman-boilerplate).
 > - **Placeholder scripts:** Some included scripts are for example purposes only until the individual platform repositories finalize their shipping and integration workflows.
-> - **Intended scope:** Use this repository strictly for **case studies, local testing, and refactoring legacy PHP codebases**.
+> - **Intended scope:** Use this repository strictly for **case studies, local testing, and refactoring legacy codebases**.
 >
 
 ## Index Of Content
@@ -74,7 +74,7 @@ By leveraging Platform Engineering principles, this project reduces cognitive lo
 
 - **Infrastructure Configuration**: Pre-configured setup files for tools like Docker or Podman, handling environment variables and platform stack definitions.
 
-- **Standard Local Stacks**: Boilerplate wrapper code to quickly spin up basic environments (e.g., PHP/MariaDB, Java/OracleDB, Python/PostgreSQL) complete with local mail sandboxes and message brokers.
+- **Standard Local Stacks**: Boilerplate wrapper code to quickly spin up basic environments *(e.g., Java/OracleDB, Python/PostgreSQL, PHP/MariaDB, etc.)* complete with local mail sandboxes and message brokers.
 
 ### Why Is It Used?
 
